@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33121366561",
+    "project_id": "school-erp-789b8",
+    "storage_bucket": "school-erp-789b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33121366561:android:d59951d64a715ef4816960",
+        "android_client_info": {
+          "package_name": "com.example.student_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeQnbAWAby2zIW8NvnwnYi1MVo3T2mC0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
